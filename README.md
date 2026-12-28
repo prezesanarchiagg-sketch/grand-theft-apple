@@ -18,6 +18,12 @@ A free open-world crime game. One company owns the town, and your brother is mis
 
 The apps aren't registered with Microsoft, Apple or Google, so your device warns you the first time. The website explains what to press.
 
+## Play online
+
+The same city with up to 8 players in a room, and no missions. Join anyone, or make a room and send friends the link or code. Players' devices connect to each other directly with [PeerJS](https://peerjs.com) (MIT licence), so players in a room could see each other's internet address. There is no typing or voice chat.
+
+![Four players meeting in the city](img/online.jpg)
+
 ## What's in it
 
 - A 14-mission story and 1,000 activities
