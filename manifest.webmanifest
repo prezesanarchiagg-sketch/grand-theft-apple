@@ -1,0 +1,37 @@
+{
+ "name": "Grand Theft Apple",
+ "short_name": "Grand Theft Apple",
+ "description": "A free open-world crime game",
+ "id": "./play.html",
+ "start_url": "./play.html",
+ "scope": "./",
+ "display": "fullscreen",
+ "display_override": [
+  "fullscreen",
+  "standalone"
+ ],
+ "orientation": "landscape",
+ "background_color": "#0b0d11",
+ "theme_color": "#0b0d11",
+ "categories": [
+  "games"
+ ],
+ "icons": [
+  {
+   "src": "img/app192.png",
+   "sizes": "192x192",
+   "type": "image/png"
+  },
+  {
+   "src": "img/app512.png",
+   "sizes": "512x512",
+   "type": "image/png"
+  },
+  {
+   "src": "img/app512.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "maskable"
+  }
+ ]
+}

@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Grand Theft Apple</title>
+<meta name="description" content="A free open-world crime game for Windows, Mac, Linux, Android, iPhone and your browser.">
+<meta name="claude:search" content="Website for Grand Theft Apple, a free open-world crime game. Play in the browser or get it for Windows, Mac, Linux, Android and iPhone. Browse all 100 cars, explore the map, test a controller and ask the built-in AI guide questions in English or Polish.">
+<meta property="og:title" content="Grand Theft Apple"><meta property="og:description" content="A free open-world crime game. Play in the browser or download it."><meta property="og:type" content="website"><meta property="og:image" content="https://prezesanarchiagg-sketch.github.io/grand-theft-apple/img/share.jpg"><meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#160e44">
+<link rel="manifest" href="manifest.webmanifest"><link rel="apple-touch-icon" href="img/app180.png"><meta name="apple-mobile-web-app-title" content="Grand Theft Apple">
+<link rel="icon" href="img/apple.svg"><link rel="preload" as="image" href="img/hero.jpg">
+<style>
+@font-face{font-family:Overpass;font-weight:500;font-display:swap;src:url(fonts/overpass-latin-500-normal.woff2) format('woff2')}
+@font-face{font-family:Overpass;font-weight:700;font-display:swap;src:url(fonts/overpass-latin-700-normal.woff2) format('woff2')}
+@font-face{font-family:Overpass;font-weight:900;font-display:swap;src:url(fonts/overpass-latin-900-normal.woff2) format('woff2')}
+:root{color-scheme:dark;--bg:#160e44;--deep:#0e0830;--card:#241a66;--car:#3a2d96;--ink:#f4f1ff;--dim:#c0b8ee;--line:#43379a;--blue:#2f62ff;--sky:#a56bf0;--glow:#4fd8ff;--pad:max(20px,env(safe-area-inset-left),env(safe-area-inset-right))}
+*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:72px;-webkit-text-size-adjust:100%;background:var(--bg)}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{animation:none!important;transition:none!important}}
+body{margin:0;background:var(--bg);color:var(--ink);font:500 17px/1.55 Overpass,system-ui,sans-serif;overflow-x:hidden}
+img{display:block;max-width:100%;height:auto}a{color:inherit}h1,h2,h3,p{margin:0}h1,h2,h3{font-weight:900;line-height:1.05;text-wrap:balance}
+button,input,select{font:inherit;color:inherit}[hidden]{display:none!important}:focus-visible{outline:3px solid var(--glow);outline-offset:3px}
+.w{max-width:1180px;margin:0 auto;padding:0 var(--pad)}
+nav{position:sticky;top:0;z-index:5;background:var(--deep);padding-top:env(safe-area-inset-top)}
+nav .w{display:flex;align-items:center;gap:26px;min-height:58px}nav b img{width:34px;height:34px;flex:none}nav b{display:flex;align-items:center;gap:10px;line-height:1.1;font-weight:900;font-size:20px;margin-right:auto}
+nav a{white-space:nowrap;text-decoration:none;font-weight:700;font-size:15px;padding:12px 0}nav a:hover{color:var(--glow)}
+.hero{position:relative}
+.hero>img{width:100%;height:min(68vh,760px);min-height:430px;object-fit:cover;object-position:42% 82%;-webkit-mask-image:linear-gradient(#000 68%,#0000);mask-image:linear-gradient(#000 68%,#0000)}
+.hero .w{position:relative;margin-top:clamp(-110px,-11vh,-56px);display:flex;align-items:flex-end;justify-content:space-between;gap:20px 50px;flex-wrap:wrap}
+h1{font-size:clamp(52px,7.7vw,108px);line-height:.8;letter-spacing:-.04em;text-shadow:0 4px 0 #2a1a86,0 14px 50px #0e083099}
+.sell{max-width:430px}.sell p{font-size:19px;font-weight:700;line-height:1.4;margin-bottom:16px}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:52px;padding:8px 24px;border:0;border-radius:8px;background:var(--blue);color:#fff;font:700 18px/1.2 Overpass,system-ui,sans-serif;text-decoration:none;cursor:pointer;text-align:center;transition:background .15s}
+.btn:hover{background:#4a78ff}.btn.k{background:#f4f1ff;color:#1d1258}.btn.k:hover{background:#fff}.btns{display:flex;flex-wrap:wrap;gap:12px}
+section,section.w{padding-top:92px}h2{font-size:clamp(36px,5.6vw,64px);letter-spacing:-.025em}.lead{margin-top:14px;max-width:62ch;color:var(--dim);font-size:18px}
+.get{margin-top:30px;display:grid;gap:8px}
+.row{display:grid;grid-template-columns:190px 1fr auto;gap:8px 28px;align-items:center;padding:20px 24px;background:var(--card);border-radius:10px}
+.row h3{font-size:26px}.row h3 small{display:block;margin-top:8px;font-size:14px;font-weight:700;color:var(--glow)}
+.row p{max-width:60ch}.row .n{color:var(--dim);font-size:15px;margin-top:6px}.row .btn{min-width:216px;background:var(--car)}.row .btn:hover{background:#4c3dbd}
+.row.me{background:#33249a;padding-top:28px;padding-bottom:28px}.row.me .btn{background:var(--blue)}.row.me .n{color:#d6d0fa}
+code{font-size:.9em;background:#0e083080;padding:2px 6px;border-radius:4px}
+.say{margin-top:20px;padding:14px 18px;background:var(--card);border-radius:8px;max-width:70ch}
+.ask{margin-top:92px;background:#4a1fb8;padding:56px 0 60px}.ask h2{max-width:14ch}.ask .in{display:grid;grid-template-columns:1fr 1.15fr;gap:30px 60px;align-items:start}.ask .lead{color:#e6dcff}
+.chat{background:var(--deep);border-radius:14px;display:flex;flex-direction:column;height:470px;overflow:hidden}
+.log{flex:1;overflow-y:auto;padding:20px;display:flex;flex-direction:column;gap:10px;overscroll-behavior:contain;-webkit-overflow-scrolling:touch}
+.m{max-width:86%;padding:10px 15px;border-radius:14px;font-size:16px;line-height:1.5;overflow-wrap:anywhere}.m.a{background:var(--card);align-self:flex-start;border-bottom-left-radius:4px}.m.u{background:var(--blue);color:#fff;align-self:flex-end;border-bottom-right-radius:4px}
+.sug{display:flex;flex-wrap:wrap;gap:8px}.sug button,.chip{background:transparent;border:2px solid var(--line);border-radius:22px;padding:7px 14px;min-height:42px;font-weight:700;font-size:15px;cursor:pointer;line-height:1.2;text-align:left}.sug button:hover,.chip:hover{border-color:var(--glow)}
+.chat form{display:flex;gap:8px;padding:12px;background:var(--card)}.chat input{flex:1;min-width:0;background:var(--deep);border:2px solid var(--line);border-radius:8px;padding:10px 14px;font-size:16px;min-height:50px}.chat input::placeholder{color:#a79de0}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:24px}.chip[aria-pressed=true]{background:var(--ink);border-color:var(--ink);color:#1d1258}
+.cars{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin:22px 0}.car{background:var(--car);border-radius:10px;overflow:hidden;padding-bottom:14px}.car i{display:block;aspect-ratio:5/3;background:url(img/garage.webp) 0 0/1000% 1000%}
+.car h3{font-size:18px;padding:0 16px}.car p{padding:3px 16px 0;font-size:15px;color:#ddd7ff;font-variant-numeric:tabular-nums}
+.map{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);gap:36px;align-items:start;margin-top:30px}.mp{position:relative;border-radius:12px;overflow:hidden}.mp img{width:100%}
+.mp .pin{position:absolute;width:30px;height:30px;margin:-15px;border:0;padding:0;background:none;cursor:pointer}.mp .pin:after{content:"";position:absolute;inset:7px;border-radius:50%;background:var(--glow);border:2px solid #0e0830}.mp .pin.on:after{inset:2px;background:#fff}
+.mp span{position:absolute;transform:translate(-50%,-50%);font-weight:900;font-size:clamp(10px,1.25vw,15px);text-shadow:0 0 4px #0e0830,0 0 4px #0e0830,0 1px 2px #0e0830;pointer-events:none;white-space:nowrap}
+#mi{font-weight:700;font-size:20px;min-height:2.6em}
+.pics{display:grid;grid-template-columns:repeat(6,1fr);gap:14px;margin-top:30px}.pics figure{margin:0;grid-column:span 3}.pics .t{grid-column:span 2}
+.pics img{width:100%;aspect-ratio:16/9;object-fit:cover;border-radius:10px}.pics .ph img{aspect-ratio:2.16}figcaption{padding:12px 0 16px;font-weight:700;font-size:18px}figcaption span{display:block;font-weight:500;font-size:16px;color:var(--dim)}
+.band{margin-top:92px}.band img{width:100%;height:min(56vw,560px);object-fit:cover;object-position:50% 40%}
+.padw{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);gap:44px;align-items:center;margin-top:26px}.padw svg{width:100%;height:auto}.pb{fill:var(--car);stroke:none}.bt{fill:var(--bg);stroke:#8d7cf0;stroke-width:3}.on{fill:var(--glow)!important}
+.pt{fill:var(--ink);font:700 15px Overpass,system-ui,sans-serif;text-anchor:middle}.on+.pt{fill:#0e0830}#ps{font-weight:700;margin-top:6px}
+table{border-collapse:collapse;width:100%;font-size:16px}th,td{text-align:left;padding:8px 12px 8px 0;border-bottom:1px solid var(--line);vertical-align:top}th{font-weight:700}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:44px;margin-top:24px}.two h3{font-size:24px;margin-bottom:8px}.two p{color:var(--dim)}
+footer{margin-top:96px;background:var(--deep);padding:38px 0 calc(96px + env(safe-area-inset-bottom))}footer .w{display:flex;flex-wrap:wrap;gap:14px 44px;align-items:center;justify-content:space-between}footer p{max-width:60ch;color:var(--dim)}
+#play{position:fixed;inset:0;z-index:20;background:#0b0d11}#play iframe{width:100%;height:100%;border:0;display:block}
+@media(max-width:980px){.cars{grid-template-columns:repeat(3,1fr)}.ask .in,.map{grid-template-columns:1fr}}
+@media(max-width:760px){nav .w{gap:18px}section,section.w{padding-top:68px}.ask,.band{margin-top:68px}.hero>img{height:50vh;min-height:300px;object-position:38% 82%}.hero .btns,.hero .btn{width:100%}
+.row{grid-template-columns:1fr;padding:20px}.row .btn{width:100%}.row h3 small{display:inline-block;margin:0 0 0 10px}.cars{grid-template-columns:1fr 1fr;gap:10px}.car h3{font-size:16px;padding:0 12px}.car p{padding:3px 12px 0;font-size:14px}.pics figure,.pics .t{grid-column:span 6}.padw,.two{grid-template-columns:1fr;gap:26px}}
+@media(max-width:560px){nav a.x{display:none}nav .w{gap:14px}nav b{font-size:16px}nav b img{width:28px;height:28px}nav a{font-size:14px}}@media(max-height:480px){.hero>img{height:70vh;min-height:215px}.hero .w{margin-top:-52px}h1{font-size:62px}.sell p{font-size:16px;margin-bottom:10px}}
+</style></head><body>
+<nav aria-label="Main"><div class="w"><b><img src="img/apple.svg" width="34" height="34" alt="">Grand Theft Apple</b><a href="#get">Download</a><a class="x" href="#garage">Cars</a><a class="x" href="#map">Map</a><a class="x" href="#pad">Controller</a><a href="#ask">Ask the AI</a></div></nav>
+<header class="hero"><img src="img/hero.jpg" width="1920" height="1080" alt="A purple sports car with blue underglow on a snowy main street at dusk, with the crew in Santa hats and lit skyscrapers behind it"><div class="w"><h1>Grand Theft<br>Apple</h1>
+<div class="sell"><p>One company owns the town, and your brother is missing. Build a crew, take the cars and rob the vault. It's free.</p><div class="btns"><a class="btn" id="mine" href="#get">Download</a><a class="btn k" href="play.html" data-play>Play in browser</a></div></div></div></header>
+<main>
+<section id="get" class="w"><h2>Get the game</h2><p class="lead">The whole game is inside every download, so it runs without internet. Your progress is saved on the device you play on.</p>
+
+<div class="get">
+<div class="row" data-os="win"><h3>Windows</h3><div><p>Open the file and play. Nothing to install.</p><p class="n">If Windows shows a blue warning, choose More info, then Run anyway. For Windows 10 and 11, 2.1 MB.</p></div><a class="btn" href="downloads/GrandTheftApple-Windows.exe" download>Download for Windows</a></div>
+<div class="row" data-os="mac"><h3>Mac</h3><div><p>Unzip it, move Grand Theft Apple to Applications and open it.</p><p class="n">macOS blocks it the first time. Go to System Settings, Privacy &amp; Security, and choose Open Anyway. For Apple and Intel chips, macOS 11 or newer, 1.0 MB. Best with Chrome or Edge installed, otherwise it opens in Safari.</p></div><a class="btn" href="downloads/GrandTheftApple-Mac.zip" download>Download for Mac</a></div>
+<div class="row" data-os="linux"><h3>Linux</h3><div><p>Unpack it, then run <code>./install.sh</code> to add it to your app menu, or <code>./grand-theft-apple</code> to just play.</p><p class="n">Also for Steam Deck in Desktop Mode. Needs Chrome, Chromium, Brave, Edge or Vivaldi for its own window, 0.8 MB.</p></div><a class="btn" href="downloads/GrandTheftApple-Linux.tar.gz" download>Download for Linux</a></div>
+<div class="row" data-os="android"><h3>Android</h3><div><p>Download the app, open it and tap Install.</p><p class="n">Android asks you to allow installs from your browser the first time. For phones and tablets on Android 7 or newer, 0.8 MB.</p></div><a class="btn" href="downloads/GrandTheftApple-Android.apk" download>Download for Android</a></div>
+<div class="row" data-os="ios"><h3>iPhone and iPad</h3><div><p>Open the game in Safari, tap Share, then Add to Home Screen. It gets its own icon and runs full screen.</p><p class="n">Apple only allows app files from the App Store, so this is the way to install it. Start it once with internet and it works offline after that.</p></div><a class="btn" href="play.html" data-play>Open the game</a></div>
+</div></section>
+<div class="ask" id="ask"><div class="w in"><div><h2>Ask the AI about the game</h2><p class="lead">How to rob a bank, where Area 51 is, how fast a car goes, or how to install it on your phone. It answers in English and Polish.</p><p class="lead">It's a small AI trained only on Grand Theft Apple. It runs on your device, and nothing you type is sent anywhere.</p></div>
+<div class="chat"><div class="log" id="log" role="log" aria-live="polite" tabindex="0" aria-label="Chat"></div><form id="cf"><input id="ci" autocomplete="off" maxlength="200" placeholder="Ask a question" aria-label="Your question"><button class="btn">Ask</button></form></div></div></div>
+<section id="garage" class="w"><h2>All 100 cars</h2><p class="lead">Buy them, or take them off the street. Every one can get nitro, a new engine, wheels, spoilers and underglow.</p><div class="chips" id="cc"></div><div class="cars" id="cl"></div><button class="btn" id="cm" type="button">Show all</button></section>
+<section id="map" class="w"><h2>The town and the desert</h2><div class="map"><div class="mp" id="mp"><img src="img/map.webp" width="1400" height="1400" loading="lazy" alt="Map of the game with the city in the middle, farmland around it and the desert in the north-east"></div><div><p id="mi" aria-live="polite"></p><div class="chips" id="mc"></div></div></div></section>
+<div class="band"><img src="img/city.jpg" width="1600" height="900" loading="lazy" alt="Skyscrapers with lit windows at dusk, with silhouettes standing in some of them"></div>
+<section id="look" class="w" ><h2>What you'll find</h2><p class="lead">All pictures are taken in the game. The purple evening is in Settings, under Time.</p>
+<div class="pics">
+<figure><img src="img/cutscene.jpg" loading="lazy" width="1280" height="561" alt="Father Finch in a Santa hat talking in a cutscene"><figcaption>A 14-mission story<span>Find out what happened to your brother and plan the robbery at noon.</span></figcaption></figure>
+<figure><img src="img/desert.jpg" loading="lazy" width="1600" height="900" alt="Desert at dusk with a full moon and giant ribs in the sand"><figcaption>A desert with something in it<span>Giant bones, red rocks and a fence nobody talks about.</span></figcaption></figure>
+<figure class="t"><img src="img/area51.jpg" loading="lazy" width="1600" height="900" alt="A flying saucer in a hangar"><figcaption>Area 51<span>Six things you can't buy anywhere.</span></figcaption></figure>
+<figure class="t"><img src="img/xmas.jpg" loading="lazy" width="1600" height="900" alt="A decorated Christmas tree in a snowy park at dusk"><figcaption>Christmas<span>Snow, lights, and police in Santa hats.</span></figcaption></figure>
+<figure class="t"><img src="img/phone_guns.jpg" loading="lazy" width="1718" height="796" alt="The gun wheel, sorted by type of gun"><figcaption>100 guns on one wheel<span>Sorted by type, with throwables beside it.</span></figcaption></figure>
+</div></section>
+<section id="pad" class="w"><h2>Play with a controller</h2><p class="lead">Plug one in or pair it by Bluetooth, on a computer, phone or tablet. The game switches to it when you press a button.</p>
+<div class="padw"><div><svg viewBox="0 0 560 350" role="img" aria-label="Drawing of a controller that lights up when you press buttons on yours">
+<rect class="bt" data-b="6" x="92" y="8" width="84" height="34" rx="12"/><text class="pt" x="134" y="31">LT</text><rect class="bt" data-b="7" x="384" y="8" width="84" height="34" rx="12"/><text class="pt" x="426" y="31">RT</text>
+<rect class="bt" data-b="4" x="82" y="50" width="104" height="28" rx="10"/><text class="pt" x="134" y="70">LB</text><rect class="bt" data-b="5" x="374" y="50" width="104" height="28" rx="10"/><text class="pt" x="426" y="70">RB</text>
+<path class="pb" d="M130 88H430C500 88 520 150 536 250C545 310 520 340 488 334C456 328 440 276 400 262H160C120 276 104 328 72 334C40 340 15 310 24 250C40 150 60 88 130 88Z"/>
+<circle class="bt" cx="136" cy="150" r="36"/><circle class="bt" id="ls" data-b="10" cx="136" cy="150" r="22"/><circle class="bt" cx="342" cy="220" r="36"/><circle class="bt" id="rs" data-b="11" cx="342" cy="220" r="22"/>
+<rect class="bt" data-b="12" x="206" y="184" width="24" height="26" rx="4"/><rect class="bt" data-b="13" x="206" y="230" width="24" height="26" rx="4"/><rect class="bt" data-b="14" x="182" y="208" width="26" height="24" rx="4"/><rect class="bt" data-b="15" x="228" y="208" width="26" height="24" rx="4"/>
+<rect class="bt" data-b="8" x="226" y="136" width="36" height="20" rx="10"/><rect class="bt" data-b="9" x="298" y="136" width="36" height="20" rx="10"/>
+<circle class="bt" data-b="3" cx="424" cy="118" r="18"/><text class="pt" x="424" y="123">Y</text><circle class="bt" data-b="2" cx="390" cy="152" r="18"/><text class="pt" x="390" y="157">X</text><circle class="bt" data-b="1" cx="458" cy="152" r="18"/><text class="pt" x="458" y="157">B</text><circle class="bt" data-b="0" cx="424" cy="186" r="18"/><text class="pt" x="424" y="191">A</text>
+</svg><p id="ps" aria-live="polite">Press a button on your controller to test it here.</p></div>
+<table><thead><tr><th>Button</th><th>On foot</th><th>In a car</th></tr></thead><tbody>
+<tr><th>Left stick</th><td>Move and run</td><td>Steer</td></tr><tr><th>Right stick</th><td>Look</td><td>Look</td></tr><tr><th>RT</th><td>Fire</td><td>Gas</td></tr><tr><th>LT</th><td>Aim</td><td>Brake</td></tr><tr><th>A</th><td>Jump</td><td>Drift</td></tr><tr><th>X</th><td>Use, get in</td><td>Get out</td></tr><tr><th>B</th><td>Crouch</td><td>Nitro</td></tr><tr><th>Y</th><td>Gun wheel</td><td>Inside view</td></tr><tr><th>LB</th><td>Throw</td><td>Shoot</td></tr><tr><th>RB</th><td>Reload</td><td>Radio</td></tr><tr><th>D-pad</th><td colspan="2">Phone, bag, next throwable, map</td></tr></tbody></table></div></section>
+<section class="w"><h2>Before you play</h2><div class="two"><div><h3>What you need</h3><p>A computer or phone with an up-to-date browser. If it runs slowly, close other apps and turn off battery saver.</p></div><div><h3>What's in it</h3><p>Violence, gore, crime, a made-up drugs trade, sudden loud scares and flashing images. It's made for adults. You can turn on softer flashes on the title screen.</p></div></div></section>
+</main>
+<footer><div class="w"><p>Grand Theft Apple is an original, free game. The people, companies, coins and places in it are made up. It isn't connected to or approved by Rockstar Games, Take-Two or Apple Inc.</p><div class="btns"><a class="btn" style="background:var(--car)" href="https://github.com/prezesanarchiagg-sketch/grand-theft-apple">See it on GitHub</a><a class="btn" href="play.html" data-play>Play in browser</a></div></div></footer>
+
+<script src="data.js"></script><script src="site.js"></script>
+</body></html>
