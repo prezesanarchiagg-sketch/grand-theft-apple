@@ -1,0 +1,1 @@
+{"about":"Extra relay (TURN) servers for online play. They hide players' internet addresses from each other. Example: {\"urls\":[\"turn:relay.example.com:3478\"],\"username\":\"name\",\"credential\":\"password\"}","iceServers":[]}

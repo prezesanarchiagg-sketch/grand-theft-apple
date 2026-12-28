@@ -20,15 +20,15 @@ The apps aren't registered with Microsoft, Apple or Google, so your device warns
 
 ## Play online
 
-One world with everybody in it, up to 96 players, and no missions. Start a gang, ask to ride in someone's car, or open a private city for friends with a code.
+One world with everybody in it, up to 96 players, and no missions. Make your own character, draw your own skin, start a gang, ride in someone's car, and use text or voice chat. You can also open a private city for friends with a code.
 
-There is no game server. Players' devices connect to each other directly with [PeerJS](https://peerjs.com) (MIT licence), so players could see each other's internet address. There is no typing or voice chat.
+There is no game server. Players' devices connect with [PeerJS](https://peerjs.com) (MIT licence) through a relay, so players can't see each other's internet address. To use your own relay (TURN) server, add it to `relay.json`. Every copy of the game reads that file before going online. Anything in it is public.
 
 ![Four players meeting in the city](img/online.jpg)
 
 ## What's in it
 
-- A 14-mission story and 1,000 activities
+- A 14-mission story and 800 activities
 - 100 cars you can modify, with nitro
 - 100 guns, six robbery helpers and five banks
 - A city, towns, farms and a desert with a secret base
