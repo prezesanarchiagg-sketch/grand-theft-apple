@@ -1,0 +1,8 @@
+name = "grand-theft-apple-bot"
+main = "worker.js"
+compatibility_date = "2026-11-01"
+workers_dev = true
+preview_urls = false
+
+[triggers]
+crons = ["55 * * * *"]

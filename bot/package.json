@@ -1,0 +1,13 @@
+{
+  "name": "grand-theft-apple-bot",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": { "deploy": "wrangler deploy", "dev": "wrangler dev" },
+  "devDependencies": { "wrangler": "^4.0.0" },
+  "cloudflare": {
+    "bindings": {
+      "DISCORD_TOKEN": { "description": "The bot token from the Bot page in the [Discord developer portal](https://discord.com/developers/applications). Never share it with anybody." }
+    }
+  }
+}
