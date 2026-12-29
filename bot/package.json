@@ -1,6 +1,6 @@
 {
-  "name": "grand-theft-apple-bot",
-  "version": "1.0.0",
+  "name": "apple-city-bot",
+  "version": "2.0.0",
   "private": true,
   "type": "module",
   "scripts": { "deploy": "wrangler deploy", "dev": "wrangler dev" },

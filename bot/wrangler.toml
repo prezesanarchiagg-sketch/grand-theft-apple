@@ -1,8 +1,16 @@
-name = "grand-theft-apple-bot"
+name = "apple-city-bot"
 main = "worker.js"
 compatibility_date = "2026-11-01"
 workers_dev = true
 preview_urls = false
 
 [triggers]
-crons = ["55 * * * *"]
+crons = ["*/5 * * * *"]
+
+[[durable_objects.bindings]]
+name = "GATE"
+class_name = "Gate"
+
+[[migrations]]
+tag = "v1"
+new_sqlite_classes = ["Gate"]
