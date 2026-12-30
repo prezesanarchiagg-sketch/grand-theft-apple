@@ -1,6 +1,6 @@
 # Grand Theft Apple, the Discord bot
 
-It builds a whole Discord server with `/server`: channels, roles, tickets and role buttons. Commands: `/play` `/ask` `/drop` `/squad` `/car` `/gun` `/challenge` `/news` `/help`. It posts before every alien drop and is always online.
+It builds a whole Discord server with `/server`: channels, roles, tickets and role buttons. Commands: `/play` `/ask` `/drop` `/squad` `/car` `/gun` `/challenge` `/news` `/help`. `/clean` lists old channels and roles, and deletes them after the server's owner types DELETE. It posts before every alien drop and is always online.
 
 It runs on Cloudflare's free plan, so no computer has to stay on.
 
